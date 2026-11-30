@@ -14,88 +14,101 @@
 <meta property="og:image" content="https://abidesprojects.com/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&amp;family=Archivo:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600;700&amp;display=swap">
 <style>
 body{margin:0}
 a{color:inherit;text-underline-offset:5px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 1.5rem}
-.sec{border-top:1px solid #D6D3CB;padding:3.5rem 0;display:flex;flex-direction:column;gap:1.5rem}
-.label{margin:0;font-family:'Archivo Narrow','Archivo',sans-serif;font-size:clamp(24px,2.2vw,30px);line-height:1.1;font-weight:700}
+.n{font-family:'Archivo Narrow',system-ui,sans-serif}
+.w7{font-weight:700}.w6{font-weight:600}.w5{font-weight:500}
+.t1{font-size:clamp(40px,5.2vw,72px);line-height:1.02;letter-spacing:-0.015em}
+.t2{font-size:clamp(26px,2.6vw,36px);line-height:1.12;letter-spacing:-0.005em}
+.t3{font-size:clamp(21px,1.9vw,26px);line-height:1.3}
+.t4{font-size:clamp(18px,1.4vw,20px);line-height:1.5}
+.t5{font-size:16px;line-height:1.45}
+.mute{color:#5B5F5A}
+.sec{border-top:1px solid #D6D3CB;padding:3.5rem 0;display:flex;flex-direction:column;gap:1.75rem}
+.sec>h2{margin:0}
+.ph{display:block;width:clamp(112px,10vw,144px);height:clamp(112px,10vw,144px);flex:0 0 auto;object-fit:cover;object-position:50% 30%}
+.sp{display:none}
 .svc{list-style:none;margin:0;padding:0}
-.svc li{border-top:1px solid #D6D3CB;padding:1rem 0 1.05rem;font-family:'Archivo Narrow','Archivo',sans-serif;font-size:clamp(25px,2.7vw,36px);line-height:1.12;font-weight:600;letter-spacing:-0.005em;text-wrap:balance}
+.svc li{border-top:1px solid #D6D3CB;padding:0.8rem 0 0.85rem;text-wrap:balance}
 .svc li:last-child{border-bottom:1px solid #D6D3CB}
-@media (min-width:900px){.sec{display:grid;grid-template-columns:240px 1fr;gap:3rem;padding:4.5rem 0}.svc li{padding:1.15rem 0 1.2rem}}
+@media (min-width:900px){.sec{display:grid;grid-template-columns:280px 1fr;gap:3rem;padding:4.5rem 0}.svc li{padding:0.95rem 0 1rem}.sec{align-items:baseline}.sp{display:block}}
 </style>
 </head>
 <body>
-<div style="background: #F4F2ED; color: #1A1C1A; font-family: 'Archivo', system-ui, sans-serif; min-height: 100vh">
+<div style="background: #F4F2ED; color: #1A1C1A; font-family: 'Archivo Narrow', system-ui, sans-serif; min-height: 100vh">
 <div class="wrap">
 
 <header style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; padding: 1.5rem 0">
-<span style="font-family: 'Archivo Narrow', 'Archivo', sans-serif; font-size: 20px; font-weight: 700; letter-spacing: 0.01em">Abides Projects</span>
-<a href="mailto:hello@abidesprojects.com" style="font-size: 15px; font-weight: 500; text-decoration: none; padding: 12px 0">hello@abidesprojects.com</a>
+<span class="n w7 t4" style="letter-spacing: 0.01em">Abides Projects</span>
+<a href="mailto:hello@abidesprojects.com" class="t5 w5" style="text-decoration: none; padding: 12px 0">hello@abidesprojects.com</a>
 </header>
 
 <section style="padding: 2.5rem 0 4.5rem; display: flex; flex-direction: column; gap: 2rem">
-<div style="display: flex; align-items: center; gap: 1rem">
-<img src="/ben-leaver.jpg" width="280" height="280" alt="Ben Leaver" style="display: block; width: 84px; height: 84px; flex: 0 0 84px; object-fit: cover; object-position: 50% 30%">
-<span style="font-family: 'Archivo Narrow', 'Archivo', sans-serif; font-size: 26px; font-weight: 700; line-height: 1.1">Ben Leaver</span>
+<div style="display: flex; align-items: center; gap: 1.25rem">
+<img src="/ben-leaver.jpg" width="280" height="280" alt="Ben Leaver" class="ph">
+<span class="n w7 t3">Ben Leaver</span>
 </div>
-<h1 style="margin: 0; max-width: 22ch; font-family: 'Archivo Narrow', 'Archivo', sans-serif; font-size: clamp(38px, 5.2vw, 72px); line-height: 1.02; letter-spacing: -0.015em; font-weight: 700; text-wrap: balance">Twenty years in footwear and fashion, on both sides of the table.</h1>
-<p style="margin: 0; max-width: 52ch; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; color: #3A3D39">Retailers including Selfridges, Harvey Nichols and Kurt Geiger. Brands including Reiss and Kilgour. Head of Footwear at Frasers Group and most recently Commercial Director at Mallet.</p>
-<p style="margin: 0; max-width: 52ch; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55">Now working with brands and retailers on a fractional, interim or project basis.</p>
+<h1 class="n w7 t1" style="margin: 0; max-width: 22ch; text-wrap: balance">Twenty years in footwear and fashion, on both sides of the table.</h1>
+<p class="t4" style="margin: 0; max-width: 62ch; color: #3A3D39">Retailers including Selfridges, Harvey Nichols and Kurt Geiger. Brands including Reiss and Kilgour. Head of Footwear at Frasers Group and most recently Commercial Director at Mallet.</p>
+<p class="t4" style="margin: 0; max-width: 62ch">Now working with brands and retailers on a fractional, interim or project basis.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center">
-<a href="mailto:hello@abidesprojects.com" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 1.5rem; background: #3D5A45; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none">hello@abidesprojects.com</a>
-<a href="https://www.linkedin.com/in/ben-leaver-9ab110b6/" style="font-size: 16px; font-weight: 500; padding: 12px 0">LinkedIn profile</a>
+<a href="mailto:hello@abidesprojects.com" class="t5 w5" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 1.5rem; background: #3D5A45; color: #FFFFFF; text-decoration: none">hello@abidesprojects.com</a>
+<a href="https://www.linkedin.com/in/ben-leaver-9ab110b6/" class="t5 w5" style="padding: 12px 0">LinkedIn profile</a>
 </div>
 </section>
 
 <section class="sec">
-<h2 class="label">What people say</h2>
+<h2 class="n w7 t2">What people say</h2>
 <div style="display: flex; flex-direction: column; gap: 2rem">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 2.25rem 3rem">
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 0.85rem; border-top: 2px solid #3D5A45; padding-top: 1.1rem"><blockquote style="margin: 0; font-family: 'Archivo Narrow', 'Archivo', sans-serif; font-size: clamp(22px, 2vw, 26px); line-height: 1.25; font-weight: 600">“Ben has a great understanding of the balance between creative ambition and commercial success…”</blockquote><figcaption style="font-size: 15px; line-height: 1.4; color: #5B5F5A"><strong style="color: #1A1C1A; font-weight: 600">Lorenzo Federici</strong>, Independent Colour Designer</figcaption></figure>
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 0.85rem; border-top: 2px solid #3D5A45; padding-top: 1.1rem"><blockquote style="margin: 0; font-family: 'Archivo Narrow', 'Archivo', sans-serif; font-size: clamp(22px, 2vw, 26px); line-height: 1.25; font-weight: 600">“…Ben was instrumental in reshaping the group's luxury and premium footwear proposition.”</blockquote><figcaption style="font-size: 15px; line-height: 1.4; color: #5B5F5A"><strong style="color: #1A1C1A; font-weight: 600">Ben Hurren</strong>, Executive Director and Founder, Vault Brand Management</figcaption></figure>
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 0.85rem; border-top: 2px solid #3D5A45; padding-top: 1.1rem"><blockquote style="margin: 0; font-family: 'Archivo Narrow', 'Archivo', sans-serif; font-size: clamp(22px, 2vw, 26px); line-height: 1.25; font-weight: 600">“He's commercially sharp, has a great eye for opportunity and, importantly, is someone you can have a very open and honest conversation with.”</blockquote><figcaption style="font-size: 15px; line-height: 1.4; color: #5B5F5A"><strong style="color: #1A1C1A; font-weight: 600">Ryan Embleton</strong>, Tryzens Global</figcaption></figure>
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 0.85rem; border-top: 2px solid #3D5A45; padding-top: 1.1rem"><blockquote style="margin: 0; font-family: 'Archivo Narrow', 'Archivo', sans-serif; font-size: clamp(22px, 2vw, 26px); line-height: 1.25; font-weight: 600">“He was someone whose judgement I trusted…”</blockquote><figcaption style="font-size: 15px; line-height: 1.4; color: #5B5F5A"><strong style="color: #1A1C1A; font-weight: 600">Luke McConnie</strong>, Founder, Tier Zero Studio</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 0.85rem; border-top: 2px solid #3D5A45; padding-top: 1.1rem"><blockquote class="n w6 t3" style="margin: 0">“Ben has a great understanding of the balance between creative ambition and commercial success…”</blockquote><figcaption class="t5 mute"><span style="color: #1A1C1A" class="w5">Lorenzo Federici</span>, Independent Colour Designer</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 0.85rem; border-top: 2px solid #3D5A45; padding-top: 1.1rem"><blockquote class="n w6 t3" style="margin: 0">“…Ben was instrumental in reshaping the group's luxury and premium footwear proposition.”</blockquote><figcaption class="t5 mute"><span style="color: #1A1C1A" class="w5">Ben Hurren</span>, Executive Director and Founder, Vault Brand Management</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 0.85rem; border-top: 2px solid #3D5A45; padding-top: 1.1rem"><blockquote class="n w6 t3" style="margin: 0">“He's commercially sharp, has a great eye for opportunity and, importantly, is someone you can have a very open and honest conversation with.”</blockquote><figcaption class="t5 mute"><span style="color: #1A1C1A" class="w5">Ryan Embleton</span>, Tryzens Global</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 0.85rem; border-top: 2px solid #3D5A45; padding-top: 1.1rem"><blockquote class="n w6 t3" style="margin: 0">“He was someone whose judgement I trusted…”</blockquote><figcaption class="t5 mute"><span style="color: #1A1C1A" class="w5">Luke McConnie</span>, Founder, Tier Zero Studio</figcaption></figure>
 </div>
-<a href="https://www.linkedin.com/in/ben-leaver-9ab110b6/details/recommendations/" style="align-self: flex-start; font-size: 16px; font-weight: 500; padding: 10px 0">Read the full recommendations on LinkedIn</a>
+<a href="https://www.linkedin.com/in/ben-leaver-9ab110b6/details/recommendations/" class="t5 w5" style="align-self: flex-start; padding: 10px 0">Read the full recommendations on LinkedIn</a>
 </div>
 </section>
 
 <section class="sec">
-<h2 class="label">What I do</h2>
-<div style="display: flex; flex-direction: column; gap: 1.5rem">
-<p style="margin: 0; font-family: 'Archivo Narrow', 'Archivo', sans-serif; font-size: clamp(21px, 2vw, 26px); font-weight: 600; line-height: 1.35; letter-spacing: 0.01em; text-wrap: balance; color: #3D5A45">Sneakers&nbsp;· Running&nbsp;· Formal&nbsp;· Boots&nbsp;· Heels&nbsp;·&nbsp;Sandals</p>
-<ul class="svc">
-<li>Buying, merchandising and range planning</li>
+<h2 class="n w7 t2">What I do</h2>
+<div style="display: flex; flex-direction: column; gap: 1.25rem">
+<ul class="svc n w5 t3">
+<li style="border-top: 0; padding-top: 0">Buying, merchandising and range planning</li>
 <li>Wholesale, sales and showrooms</li>
 <li>Product development, sourcing and factories</li>
 <li>Retail: category strategy, spaces and pop-ups</li>
+<li>Collaborations and brand partnerships</li>
 <li>Running and performance footwear</li>
 <li>Margin, pricing and the P&amp;L</li>
 </ul>
+<p class="t4 mute" style="margin: 0; text-wrap: balance">Footwear across sneakers, running, formal, boots, heels and&nbsp;sandals.</p>
 </div>
 </section>
 
 <section class="sec">
-<h2 class="label">How I work</h2>
-<div style="display: flex; flex-direction: column; gap: 1.25rem; max-width: 46ch">
-<p style="margin: 0; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.45">Fractional, interim, project or advisory. I work inside your team: they run the plan, and keep running it when I step back.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.5; color: #3A3D39">A good place to start is a two-week commercial review of the range, pricing, wholesale and margin, with a written plan at the end.</p>
+<h2 class="n w7 t2">How I work</h2>
+<div style="display: flex; flex-direction: column; gap: 1.25rem; max-width: 56ch">
+<p class="t3" style="margin: 0">Fractional, interim, project or advisory. I work inside your team: they run the plan, and keep running it when I step back.</p>
+<p class="t4" style="margin: 0; color: #3A3D39">A good place to start is a two-week commercial review of the range, pricing, wholesale and margin, with a written plan at the end.</p>
 </div>
 </section>
 
 <section class="sec">
-<h2 class="label">Contact</h2>
+<h2 class="n w7 t2">Contact</h2>
 <div style="display: flex; flex-direction: column; gap: 1rem">
-<a href="mailto:hello@abidesprojects.com" style="font-family: 'Archivo Narrow', 'Archivo', sans-serif; font-size: clamp(30px, 4.6vw, 64px); line-height: 1.05; font-weight: 700; letter-spacing: -0.01em; text-decoration-thickness: 2px; overflow-wrap: anywhere">hello@abidesprojects.com</a>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5B5F5A">I reply within one working day. UK based, working internationally.</p>
+<a href="mailto:hello@abidesprojects.com" class="n w7 t2" style="align-self: flex-start; text-decoration-thickness: 2px; overflow-wrap: anywhere">hello@abidesprojects.com</a>
+<p class="t5 mute" style="margin: 0">I reply within one working day. UK based, working internationally.</p>
 </div>
 </section>
 
-<footer style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; padding: 1.5rem 0 2rem; border-top: 1px solid #D6D3CB; font-size: 15px; color: #5B5F5A">
-<span>© 2026 Abides Projects. Ben Leaver is named in the British Footwear Association's Footwear50.</span>
+<div class="sec" style="padding: 2.25rem 0"><span class="sp"></span><p class="t4" style="margin: 0; text-wrap: balance">Named in the British Footwear Association's Footwear50.</p></div>
+
+<footer class="t5 mute" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; padding: 1.5rem 0 2rem; border-top: 1px solid #D6D3CB">
+<span>© 2026 Abides Projects</span>
 <a href="https://www.linkedin.com/in/ben-leaver-9ab110b6/" style="padding: 12px 0">LinkedIn</a>
 </footer>
 
